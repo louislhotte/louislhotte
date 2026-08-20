@@ -7,10 +7,10 @@ Currently working on Applied AI @[**BCG X**](https://www.bcg.com/x).
 
 ## Selected Projects
 
-- [**Stable Diffusion**](https://github.com/louislhotte/seamless-stable-diffusion-cs) — Generative image modeling
-- [**GeoAI Hack 2025**](https://github.com/louislhotte/GeoAI-hack-2025-App) — Geospatial ML for locust breeding prediction
-- [**Manim Animations**](https://github.com/louislhotte/Manim-animation) — Visualizing ML, statistics & algorithms
-- [**Code Weekend**](https://github.com/louislhotte/codeweekend) — Heuristic optimization
+- [Stable Diffusion](https://github.com/louislhotte/seamless-stable-diffusion-cs) — Generative image modeling
+- [GeoAI Hack 2025](https://github.com/louislhotte/GeoAI-hack-2025-App) — Geospatial ML for locust breeding prediction
+- [Manim Animations](https://github.com/louislhotte/Manim-animation) — Visualizing ML, statistics & algorithms
+- [Code Weekend](https://github.com/louislhotte/codeweekend) — Heuristic optimization
 
 ## Hackathon Credentials
 
