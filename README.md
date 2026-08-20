@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Louis 👋
 
-<!--
-**louislhotte/louislhotte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently working on Applied AI @BCG X.
 
-Here are some ideas to get you started:
+School: CentraleSupélec (AI Major)
+Experience in GenAI, Machine Learning & Mixed-Integer Programming (MIP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected projects**:
+- Stable Diffusion — Generative image modeling
+- GeoAI Hack 2025 — Geospatial ML for locust breeding prediction
+- Manim Animations — Visualizing ML, statistics & algorithms
+- Code Weekend — Heuristic optimization
+
+**Hackathon Credentials**
+🥇 GeoAI Hackathon 2025 — 1st place · project
+🥇 Citadel C1 Europe Regional 2024 — 1st place
+🥇 BCG X Datathon 2023 — 1st place
+🥇 Green Code Hackathon 2022 — 1st place / Best Pitch
