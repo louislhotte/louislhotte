@@ -12,7 +12,7 @@ Experience in GenAI, Machine Learning & Mixed-Integer Programming (MIP)
 - Code Weekend — Heuristic optimization
 
 **Hackathon Credentials**
-🥇 GeoAI Hackathon 2025 — 1st place · project
-🥇 Citadel C1 Europe Regional 2024 — 1st place
-🥇 BCG X Datathon 2023 — 1st place
-🥇 Green Code Hackathon 2022 — 1st place / Best Pitch
+- 🥇 GeoAI Hackathon 2025 — 1st place · project
+- 🥇 Citadel C1 Europe Regional 2024 — 1st place
+- 🥇 BCG X Datathon 2023 — 1st place
+- 🥇 Green Code Hackathon 2022 — 1st place / Best Pitch
