@@ -5,6 +5,8 @@ Currently working on Applied AI @[**BCG X**](https://www.bcg.com/x).
 **School:** CentraleSupélec (AI Major)  
 **Experience:** GenAI, Machine Learning & Mixed-Integer Programming (MIP)
 
+**Product Experience:** [EditorAI](https://www.bcg.com/x/product-library/document-editor-ai-by-bcg-x)
+
 ## Selected Projects
 
 - [Stable Diffusion](https://github.com/louislhotte/seamless-stable-diffusion-cs) — Generative image modeling
